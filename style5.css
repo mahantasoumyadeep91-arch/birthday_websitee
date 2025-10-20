@@ -1,0 +1,155 @@
+/* ========== COMMON STYLE ========== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  color: white;
+}
+
+/* ========== FRONT PAGE (index5.html) ========== */
+.front {
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+button {
+  padding: 15px 40px;
+  border: none;
+  border-radius: 30px;
+  background-color: white;
+  color: #ff4081;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+/* ========== WISH PAGE (wish.html) ========== */
+.wish-page {
+  background: linear-gradient(to bottom, #ff758c, #ff7eb3);
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.balloons div {
+  width: 40px;
+  height: 60px;
+  background: radial-gradient(circle, #fff, #ff4081);
+  border-radius: 50%;
+  position: absolute;
+  bottom: -100px;
+  animation: float 6s infinite ease-in;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-800px); opacity: 0; }
+}
+
+.cake {
+  font-size: 100px;
+  margin-top: 100px;
+}
+
+.message {
+  margin-top: 40px;
+}
+
+#nextBtn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+}
+
+/* ========== PHOTOS PAGE (photos.html) ========== */
+.photos-page {
+  background: linear-gradient(135deg, #ff85a2, #ffc3a0);
+  min-height: 100vh;
+  color: white;
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  margin-top: 30px;
+  font-size: 2.5em;
+  text-shadow: 0 0 15px #fff;
+}
+
+/* Photo Gallery Slideshow */
+.gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: 70vh;
+}
+
+.gallery img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255,255,255,0.8);
+  display: none;
+}
+
+.gallery img.active {
+  display: block;
+  animation: fade 1s ease-in-out;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Buttons */
+.controls {
+  position: fixed;
+  bottom: 40px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between; /* keeps one on left, one on right */
+  padding: 0 80px; /* distance from screen edges */
+  z-index: 10;
+}
+
+.controls button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #ff4081;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.controls button:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 15px white;
+}
+
+
+
+/* Footer */
+.footer {
+  margin-top: 30px;
+  font-size: 1.2em;
+  color: #fff;
+  text-shadow: 0 0 10px #fff;
+}
